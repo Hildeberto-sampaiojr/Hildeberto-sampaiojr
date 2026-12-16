@@ -9,6 +9,7 @@
 <br/>
 
 <a href="https://github.com/hildebertosampaiojr-bot?tab=repositories"><img src="https://img.shields.io/badge/EXPLORAR_PROJETOS-141313?style=for-the-badge&logo=github&logoColor=C99765" alt="Explorar projetos"/></a>
+<a href="https://www.linkedin.com/in/hildeberto-junior/"><img src="https://img.shields.io/badge/LINKEDIN-141313?style=for-the-badge&logo=linkedin&logoColor=C99765" alt="LinkedIn de Hildeberto Júnior"/></a>
 <img src="https://komarev.com/ghpvc/?username=hildebertosampaiojr-bot&color=C99765&style=for-the-badge&label=VISITAS" alt="Visualizações do perfil"/>
 
 </div>
