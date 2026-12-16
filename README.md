@@ -8,9 +8,9 @@
 
 <br/>
 
-<a href="https://github.com/hildebertosampaiojr-bot?tab=repositories"><img src="https://img.shields.io/badge/EXPLORAR_PROJETOS-141313?style=for-the-badge&logo=github&logoColor=C99765" alt="Explorar projetos"/></a>
+<a href="https://github.com/Hildeberto-sampaiojr?tab=repositories"><img src="https://img.shields.io/badge/EXPLORAR_PROJETOS-141313?style=for-the-badge&logo=github&logoColor=C99765" alt="Explorar projetos"/></a>
 <a href="https://www.linkedin.com/in/hildeberto-junior/"><img src="https://img.shields.io/badge/LINKEDIN-141313?style=for-the-badge&logo=linkedin&logoColor=C99765" alt="LinkedIn de Hildeberto Júnior"/></a>
-<img src="https://komarev.com/ghpvc/?username=hildebertosampaiojr-bot&color=C99765&style=for-the-badge&label=VISITAS" alt="Visualizações do perfil"/>
+<img src="https://komarev.com/ghpvc/?username=Hildeberto-sampaiojr&color=C99765&style=for-the-badge&label=VISITAS" alt="Visualizações do perfil"/>
 
 </div>
 
@@ -138,66 +138,66 @@ Busco unir organização, boas práticas de desenvolvimento e aprendizado contí
 <tr>
 <td width="50%" valign="top">
 
-### 🚨 [Alertê](https://github.com/hildebertosampaiojr-bot/Alertae)
+### 🚨 [Alertê](https://github.com/Hildeberto-sampaiojr/Alertae)
 Aplicação de alertas, ocorrências e emergências com navegação por mapa.
 
 **Foco:** interface web · geolocalização · experiência do usuário
 
-[**VER CÓDIGO ↗**](https://github.com/hildebertosampaiojr-bot/Alertae)
+[**VER CÓDIGO ↗**](https://github.com/Hildeberto-sampaiojr/Alertae)
 
 </td>
 <td width="50%" valign="top">
 
-### 🏋️ [Sistema de Treino](https://github.com/hildebertosampaiojr-bot/Sistema-de-Treino)
+### 🏋️ [Sistema de Treino](https://github.com/Hildeberto-sampaiojr/Sistema-de-Treino)
 Sistema de organização e acompanhamento de treinos com experiências personalizadas.
 
 **Foco:** interface web · organização de dados · experiência do usuário
 
-[**VER CÓDIGO ↗**](https://github.com/hildebertosampaiojr-bot/Sistema-de-Treino)
+[**VER CÓDIGO ↗**](https://github.com/Hildeberto-sampaiojr/Sistema-de-Treino)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🌐 [Landpage-JS](https://github.com/hildebertosampaiojr-bot/Landpage-JS)
+### 🌐 [Landpage-JS](https://github.com/Hildeberto-sampaiojr/Landpage-JS)
 Projeto de desenvolvimento de landing page com JavaScript.
 
 **Foco:** desenvolvimento web · interface
 
-[**VER CÓDIGO ↗**](https://github.com/hildebertosampaiojr-bot/Landpage-JS)
+[**VER CÓDIGO ↗**](https://github.com/Hildeberto-sampaiojr/Landpage-JS)
 
 </td>
 <td width="50%" valign="top">
 
-### 🧪 [Laboratório](https://github.com/hildebertosampaiojr-bot/Laboratorio)
+### 🧪 [Laboratório](https://github.com/Hildeberto-sampaiojr/Laboratorio)
 Espaço de estudos, práticas e experimentação técnica.
 
 **Foco:** aprendizado contínuo · prototipação
 
-[**VER CÓDIGO ↗**](https://github.com/hildebertosampaiojr-bot/Laboratorio)
+[**VER CÓDIGO ↗**](https://github.com/Hildeberto-sampaiojr/Laboratorio)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### ☕ [Oro Café](https://github.com/hildebertosampaiojr-bot/Cafeteria---Trabalho-javascript)
+### ☕ [Oro Café](https://github.com/Hildeberto-sampaiojr/Cafeteria---Trabalho-javascript)
 Cafeteria digital com cardápio interativo, sacola, acompanhamento de pedidos e jogos personalizados.
 
 **Foco:** JavaScript · manipulação do DOM · Canvas · experiência do usuário
 
-[**VER CÓDIGO ↗**](https://github.com/hildebertosampaiojr-bot/Cafeteria---Trabalho-javascript) · [**ACESSAR SITE ↗**](https://hildebertosampaiojr-bot.github.io/Cafeteria---Trabalho-javascript/)
+[**VER CÓDIGO ↗**](https://github.com/Hildeberto-sampaiojr/Cafeteria---Trabalho-javascript) · [**ACESSAR SITE ↗**](https://hildeberto-sampaiojr.github.io/Cafeteria---Trabalho-javascript/cafeteria-oro.html)
 
 </td>
 <td width="50%" valign="top">
 
-### 💡 [Lâmpada Funcional](https://github.com/hildebertosampaiojr-bot/Lampada-Funcional)
+### 💡 [Lâmpada Funcional](https://github.com/Hildeberto-sampaiojr/Lampada-Funcional)
 Simulador de interruptor que alterna a iluminação e a aparência da página em tempo real.
 
 **Foco:** JavaScript · lógica condicional · eventos · manipulação do DOM
 
-[**VER CÓDIGO ↗**](https://github.com/hildebertosampaiojr-bot/Lampada-Funcional) · [**ACESSAR SITE ↗**](https://hildebertosampaiojr-bot.github.io/Lampada-Funcional/)
+[**VER CÓDIGO ↗**](https://github.com/Hildeberto-sampaiojr/Lampada-Funcional) · [**ACESSAR SITE ↗**](https://hildeberto-sampaiojr.github.io/Lampada-Funcional/)
 
 </td>
 </tr>
@@ -209,8 +209,8 @@ Simulador de interruptor que alterna a iluminação e a aparência da página em
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=hildebertosampaiojr-bot&show_icons=true&hide_border=true&bg_color=0B0B0D&title_color=C99765&text_color=F6DFC0&icon_color=C99765" height="160" alt="Estatísticas do GitHub" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hildebertosampaiojr-bot&layout=compact&hide_border=true&bg_color=0B0B0D&title_color=C99765&text_color=F6DFC0" height="160" alt="Linguagens mais usadas" />
+<img src="https://github-readme-stats.vercel.app/api?username=Hildeberto-sampaiojr&show_icons=true&hide_border=true&bg_color=0B0B0D&title_color=C99765&text_color=F6DFC0&icon_color=C99765" height="160" alt="Estatísticas do GitHub" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hildeberto-sampaiojr&layout=compact&hide_border=true&bg_color=0B0B0D&title_color=C99765&text_color=F6DFC0" height="160" alt="Linguagens mais usadas" />
 
 
 </div>
@@ -223,8 +223,8 @@ Simulador de interruptor que alterna a iluminação e a aparência da página em
 
 **Aberto a compartilhar conhecimento, colaborar e construir soluções digitais.**
 
-<a href="https://github.com/hildebertosampaiojr-bot"><img src="https://img.shields.io/badge/GITHUB-0B0B0D?style=for-the-badge&logo=github&logoColor=C99765" alt="Perfil GitHub"/></a>
-<a href="https://github.com/hildebertosampaiojr-bot?tab=repositories"><img src="https://img.shields.io/badge/PROJETOS-0B0B0D?style=for-the-badge&logo=github&logoColor=C99765" alt="Repositórios"/></a>
+<a href="https://github.com/Hildeberto-sampaiojr"><img src="https://img.shields.io/badge/GITHUB-0B0B0D?style=for-the-badge&logo=github&logoColor=C99765" alt="Perfil GitHub"/></a>
+<a href="https://github.com/Hildeberto-sampaiojr?tab=repositories"><img src="https://img.shields.io/badge/PROJETOS-0B0B0D?style=for-the-badge&logo=github&logoColor=C99765" alt="Repositórios"/></a>
 
 <br/><br/>
 
