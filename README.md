@@ -62,14 +62,12 @@ Busco unir organização, boas práticas de desenvolvimento e aprendizado contí
   <img src="https://skillicons.dev/icons?i=sqlite&amp;theme=dark" width="48" alt="SQLite" title="SQLite" />
   <img src="https://skillicons.dev/icons?i=postgres&amp;theme=dark" width="48" alt="PostgreSQL" title="PostgreSQL" />
 
-  <img src="./assets/competencias/sql.svg" width="48" alt="SQL" title="SQL" />
 </p>
 
 ### 🖥️ Infraestrutura
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=windows&amp;theme=dark" width="48" alt="Windows" title="Windows" />
-  <img src="https://skillicons.dev/icons?i=powershell&amp;theme=dark" width="48" alt="PowerShell" title="PowerShell" />
   <img src="https://skillicons.dev/icons?i=docker&amp;theme=dark" width="48" alt="Docker" title="Docker" />
   <img src="https://skillicons.dev/icons?i=kubernetes&amp;theme=dark" width="48" alt="Kubernetes" title="Kubernetes" />
 
@@ -82,11 +80,7 @@ Busco unir organização, boas práticas de desenvolvimento e aprendizado contí
   <img src="https://skillicons.dev/icons?i=git&amp;theme=dark" width="48" alt="Git" title="Git" />
   <img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="48" alt="GitHub" title="GitHub" />
   <img src="https://skillicons.dev/icons?i=gitlab&amp;theme=dark" width="48" alt="GitLab" title="GitLab" />
-  <img src="https://skillicons.dev/icons?i=githubactions&amp;theme=dark" width="48" alt="GitHub Actions" title="GitHub Actions" />
 
-  <img src="./assets/competencias/gitlab-ci.svg" width="48" alt="GitLab CI/CD" title="GitLab CI/CD" />
-  <img src="./assets/competencias/github-pages.svg" width="48" alt="GitHub Pages" title="GitHub Pages" />
-  <img src="./assets/competencias/argo-cd.svg" width="48" alt="Argo CD" title="Argo CD" />
 </p>
 
 ### 🔐 Segurança e autenticação
@@ -104,7 +98,6 @@ Busco unir organização, boas práticas de desenvolvimento e aprendizado contí
   <img src="https://skillicons.dev/icons?i=figma&amp;theme=dark" width="48" alt="Figma" title="Figma" />
 
   <img src="./assets/competencias/storybook.svg" width="48" alt="Storybook" title="Storybook" />
-  <img src="./assets/competencias/design-system.svg" width="48" alt="Design System" title="Design System" />
   <img src="./assets/competencias/ui-ux.svg" width="48" alt="UI/UX" title="UI/UX" />
 </p>
 
@@ -117,8 +110,6 @@ Busco unir organização, boas práticas de desenvolvimento e aprendizado contí
   <img src="https://skillicons.dev/icons?i=md&amp;theme=dark" width="48" alt="Markdown" title="Markdown" />
 
   <img src="./assets/competencias/mermaid.svg" width="48" alt="Mermaid" title="Mermaid" />
-  <img src="./assets/competencias/plantuml.svg" width="48" alt="PlantUML" title="PlantUML" />
-  <img src="./assets/competencias/codex.svg" width="48" alt="Codex" title="Codex" />
 </p>
 
 </div>
@@ -220,7 +211,6 @@ Simulador de interruptor que alterna a iluminação e a aparência da página em
 <img src="https://github-readme-stats.vercel.app/api?username=hildebertosampaiojr-bot&show_icons=true&hide_border=true&bg_color=0B0B0D&title_color=C99765&text_color=F6DFC0&icon_color=C99765" height="160" alt="Estatísticas do GitHub" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hildebertosampaiojr-bot&layout=compact&hide_border=true&bg_color=0B0B0D&title_color=C99765&text_color=F6DFC0" height="160" alt="Linguagens mais usadas" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hildebertosampaiojr-bot&bg_color=0b0b0d&color=f6dfc0&line=c99765&point=f6dfc0&area=true&hide_border=true" width="96%" alt="Gráfico de contribuições" />
 
 </div>
 
